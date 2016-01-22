@@ -3,7 +3,7 @@
 Set the http proxy to the IP address
 Set the http to the port on localhost that the application will be running on
 
-http_proxy: "http://95.172.74.3:80"
+http_proxy: "http://xx.xx.xx.xx:80"
 tunnels:
   client:
     proto:
