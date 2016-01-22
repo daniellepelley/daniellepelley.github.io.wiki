@@ -1,4 +1,4 @@
-​​​## Adding a Tag
+# ​Adding a Tag
 
 This tags the current commit with a custom tag name.
 
